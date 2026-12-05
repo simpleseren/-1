@@ -1,0 +1,22 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.obsidian/
+.vscode/
+.idea/
+
+# 临时与编译产物
+*.tmp
+*.bak
+*.swp
+*~
+build/
+dist/
+
+# 日志与本地配置
+*.log
+.env
+# 实验产生的大文件
+*.bin
+*.img
